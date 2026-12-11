@@ -1,0 +1,5 @@
+{
+  "name": "prototype-juau",
+  "owner": { "name": "Akioki-accounting" },
+  "plugins": [{ "name": "temas", "source": "./" }]
+}
