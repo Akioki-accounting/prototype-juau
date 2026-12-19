@@ -1,1 +1,1 @@
-{ "name": "temas", "version": "0.1.0", "description": "Temas do app: Natal (neve e pinheiros) e Claude (boneco 3D girando); troque com /tema" }
+{"name": "temas", "version": "0.1.0", "description": "Temas do app: Natal (neve e pinheiros) e Claude (boneco 3D girando); troque com /tema", "license": "Apache-2.0", "author": {"name": "Fernando Akio Kikuchi"}}
